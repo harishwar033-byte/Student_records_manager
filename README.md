@@ -19,8 +19,8 @@ python main.py
  
 ## Student Details
  
-Name: Ganeshkumar G
-Roll Number: 2403713810421036
+Name: Harishwar S
+Roll Number: 2403713810421043
  
 ## Technology Used
  - Python- JSON
